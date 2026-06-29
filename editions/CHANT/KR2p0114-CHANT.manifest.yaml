@@ -1,0 +1,33 @@
+canonical_identifier: bkk:krp/KR2p0114/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR2p0114/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 甘肅武威磨咀子漢墓王杖詔書令冊
+  identifiers:
+    krp: KR2p0114
+  tags:
+    kr-categories: KR2p
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0114.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR2p0114_001-CHANT.yaml, hash: 'sha256:9a19c5825180dd700a17376a6d85e2bd4ae0aaa6b88f3d4aaa3dd259a298fecd'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR2p0114_001-CHANT.markers.yaml, hash: 'sha256:e583f1d9ba1d0aa9e07fd0dc0729782a7736a46e51c41a8839bd403ffeb23736'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR2p0114_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 640
+  label: 散見簡牘合輯甘肅武威磨咀子漢墓王杖詔書令冊
+  type: section
+  level: 1
+hash: sha256:956f2cfe4998804509c20b95d2c17002ef91909b6e67829a921a80ffef679087
