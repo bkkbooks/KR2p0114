@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR2p0114_001.yaml, hash: 'sha256:3a71b62042826828fb1161662403dcfcdee5d87bbddb756c5172e5d92200b758'}
+  - {seq: 1, filename: KR2p0114_001.yaml, hash: 'sha256:9a19c5825180dd700a17376a6d85e2bd4ae0aaa6b88f3d4aaa3dd259a298fecd'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2p0114_001.markers.yaml, hash: 'sha256:a8acafc1c2416d4dde59efd42a21046f9841192ea02e56ab899a326359d03672'}
+  - {seq: 1, role: markers, filename: assets/KR2p0114_001.markers.yaml, hash: 'sha256:15b83738898dac51eb3dc59a239aa48718b2858f4e50b7183254964e67e44d4b'}
 table_of_contents:
 - ref:
     seq: 1
@@ -30,7 +30,4 @@ table_of_contents:
   label: 散見簡牘合輯甘肅武威磨咀子漢墓王杖詔書令冊
   type: section
   level: 1
-hash: sha256:e086ccf0865e35dbbf532a68d79446a538faa70ceb86c4514a468ffcf69dadf4
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:9b1610b083ec77b136c55589a4c2a11f5f7a34c89bfb9317e8200fa0212f79ae
