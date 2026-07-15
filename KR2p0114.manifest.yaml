@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR2p0114/v1
 canonical_location: https://kanripo.org/bkk/KR2p0114/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 甘肅武威磨咀子漢墓王杖詔書令冊
   identifiers:
@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR2p0114_001.yaml, hash: 'sha256:9a19c5825180dd700a17376a6d85e2bd4ae0aaa6b88f3d4aaa3dd259a298fecd'}
+  - {seq: 1, filename: KR2p0114_001.yaml, hash: 'sha256:be6d6eb7953af4a0deb6b07cc8741189b047d1adb98dae600f76ea0fd024dcd4'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2p0114_001.markers.yaml, hash: 'sha256:15b83738898dac51eb3dc59a239aa48718b2858f4e50b7183254964e67e44d4b'}
+  - {seq: 1, role: markers, filename: assets/KR2p0114_001.markers.yaml, hash: 'sha256:b1a0bfc86837a5f85261d4aa66f802c645d0ca4827558d3f33a0e1d22ccb355e'}
 table_of_contents:
 - ref:
     seq: 1
@@ -30,4 +30,7 @@ table_of_contents:
   label: 散見簡牘合輯甘肅武威磨咀子漢墓王杖詔書令冊
   type: section
   level: 1
-hash: sha256:9b1610b083ec77b136c55589a4c2a11f5f7a34c89bfb9317e8200fa0212f79ae
+hash: sha256:b1910594af28f4dea00336f4a87d00f09a087c5f2ce013bfe288db427ba79cec
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
